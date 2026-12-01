@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zhujunbin.cloud/sitemap-index.xml
+Sitemap: https://zhujunbin.bond/sitemap-index.xml
